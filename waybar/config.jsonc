@@ -19,21 +19,26 @@
   "sway/workspaces": {
     "format": "<span size='larger'>{name}</span> {windows}",
     "format-window-separator": " ",
-    "window-rewrite-default": "{name}",
+    "window-rewrite-default": "󰣆",
     "window-format": "<span color='#e0e0e0'>{name}</span>",
     "window-rewrite": {
       "class<.*[Aa]lacritty.*>": "",
 
+      "class<.*[Ff]irefox.*> title<.*[Cc]hess\\.com.*>": "󰡙",
       "class<.*[Ff]irefox.*>": "",
-      "class<.*[Bb]rave-browser.*> title<.*[Gg]ithub.*>": "",
-      "class<.*[Bb]rave-browser.*>": "",
+      "class<.*[Bb]rave-browser.*> title<.*[Gg]it[Hh]ub.*>": "",
+      "class<.*[Bb]rave-browser.*>": "󰖟",
+
+      "title<.*[Ss]cid vs\\.? [Pp][Cc].*>": "󰡘",
+      "class<.*[Ss]cid.*>": "󰡗",
 
       "class<.*[Tt]hunar.*>": "",
-      "class<.*rclone.*>": "",
+      "class<.*rclone.*>": "󰅟",
 
       "class<.*[Cc]ode.*>": "",
-      "title<.* - (.*) - VSCodium>": "codium $1",
-      "class<.*[Gg]ithub.*>": "",
+      "class<.*[Cc]odium.*>": "󰨞",
+      "title<.* - (.*) - VSCodium>": "󰨞 $1",
+      "class<.*[Gg]it[Hh]ub.*>": "",
 
       "class<.*libreoffice-startcenter.*>": "󰈙",
       "class<.*libreoffice-writer.*>": "",
@@ -43,23 +48,23 @@
       "class<.*libreoffice-base.*>": "",
       "class<.*libreoffice-math.*>": "",
       "class<.*[Cc]alibre.*>": "",
-      "class<.*zathura.*>": "",
+      "class<.*[Zz]athura.*>": "",
 
-      "class<.*[Mm]pv.*>": "",
-      "class<.*Sony LIV.*>": "󰎁",
-      "title<.*imv.*>": "",
-      "title<.*youtube.*>": "",
+      "class<.*[Mm]pv.*>": "󰐹",
+      "title<.*[Ss]ony ?[Ll][Ii][Vv].*>": "󰎁",
+      "class<.*[Ii]mv.*>": "",
+      "title<.*[Yy]ou[Tt]ube.*>": "",
 
-      "title<.*gemini.*>": "",
-      "title<.*Presenting.*>": "󰐨"
+      "title<.*[Gg]emini.*>": "",
+      "title<.*[Pp]resenting.*>": "󰐨"
     }
   },
   "sway/window": {
     "format": " {title:.40} ",
     "expand": true,
-    "icon": true,
-    "icon-size": 20,
+    "icon": false,
     "rewrite": {
+      "(.*)Chess\\.com(.*) - Mozilla Firefox": "󰡙 $1Chess.com$2",
       "(.*) - Mozilla Firefox": "󰈹 $1",
       "VSCodium": "󰨞 VSCodium",
       "(.*) — Konsole": " $1",
@@ -75,51 +80,49 @@
     "tooltip-format": "{app}: {title}"
   },
   "hyprland/workspaces": {
-    "format": "<span size='larger'>{name}</span> {windows}",
-    "format-window-separator": " ",
-    "window-rewrite-default": "{name}",
-    "window-format": "<span color='#e0e0e0'>{name}</span>",
-    "show-special": true,
-    "special-visible-only": true,
-    "window-rewrite": {
-      "class<.*[Aa]lacritty.*>": "",
-
-      "class<.*[Ff]irefox.*>": "",
-      "class<.*[Bb]rave-browser.*> title<.*[Gg]ithub.*>": "",
-      "class<.*[Bb]rave-browser.*>": "",
-
-      "class<.*[Tt]hunar.*>": "",
-      "class<.*rclone.*>": "",
-
-      "class<.*[Cc]ode.*>": "",
-      "title<.* - (.*) - VSCodium>": "codium $1",
-      "class<.*[Gg]ithub.*>": "",
-
-      "class<.*libreoffice-startcenter.*>": "󰈙",
-      "class<.*libreoffice-writer.*>": "",
-      "class<.*libreoffice-calc.*>": "",
-      "class<.*libreoffice-impress.*>": "",
-      "class<.*libreoffice-draw.*>": "󰇞",
-      "class<.*libreoffice-base.*>": "",
-      "class<.*libreoffice-math.*>": "",
-      "class<.*[Cc]alibre.*>": "",
-      "class<.*zathura.*>": "",
-
-      "class<.*[Mm]pv.*>": "",
-      "class<.*Sony LIV.*>": "󰎁",
-      "title<.*imv.*>": "",
-      "title<.*youtube.*>": "",
-
-      "title<.*gemini.*>": "",
-      "title<.*Presenting.*>": "󰐨"
-    }
+      "format": "<span size='larger'>{name}</span> {windows}",
+      "format-window-separator": " ",
+      "window-rewrite-default": "󰣆",
+      "window-format": "<span color='#e0e0e0'>{name}</span>",
+      "show-special": true,
+      "special-visible-only": true,
+      "window-rewrite": {
+          "class<.*[Aa]lacritty.*>": "",
+          "class<.*[Ff]irefox.*> title<.*[Cc]hess\\.com.*>": "󰡙",
+          "class<.*[Ff]irefox.*>": "",
+          "class<.*[Bb]rave-browser.*> title<.*[Gg]it[Hh]ub.*>": "",
+          "class<.*[Bb]rave-browser.*>": "󰖟",
+          "title<.*[Ss]cid vs\\.? [Pp][Cc].*>": "󰡘",
+          "class<.*[Ss]cid.*>": "󰡗",
+          "class<.*[Tt]hunar.*>": "",
+          "class<.*rclone.*>": "󰅟",
+          "class<.*[Cc]ode.*>": "",
+          "class<.*[Cc]odium.*>": "󰨞",
+          "title<.* - (.*) - VSCodium>": "󰨞 $1",
+          "class<.*[Gg]it[Hh]ub.*>": "",
+          "class<.*libreoffice-startcenter.*>": "󰈙",
+          "class<.*libreoffice-writer.*>": "",
+          "class<.*libreoffice-calc.*>": "",
+          "class<.*libreoffice-impress.*>": "",
+          "class<.*libreoffice-draw.*>": "󰇞",
+          "class<.*libreoffice-base.*>": "",
+          "class<.*libreoffice-math.*>": "",
+          "class<.*[Cc]alibre.*>": "",
+          "class<.*[Zz]athura.*>": "",
+          "class<.*[Mm]pv.*>": "󰐹",
+          "title<.*[Ss]ony ?[Ll][Ii][Vv].*>": "󰎁",
+          "class<.*[Ii]mv.*>": "",
+          "title<.*[Yy]ou[Tt]ube.*>": "",
+          "title<.*[Gg]emini.*>": "",
+          "title<.*[Pp]resenting.*>": "󰐨"
+      }
   },
   "hyprland/window": {
     "format": " {title:.40} ",
     "expand": true,
-    "icon": true,
-    "icon-size": 20,
+    "icon": false,
     "rewrite": {
+      "(.*)Chess\\.com(.*) - Mozilla Firefox": "󰡙 $1Chess.com$2",
       "(.*) - Mozilla Firefox": "󰈹 $1",
       "VSCodium": "󰨞 VSCodium",
       "(.*) — Konsole": " $1",
@@ -128,8 +131,8 @@
     }
   },
   "tray": {
-    "icon-size": 25,
-    "spacing": 0
+    "icon-size": 18,
+    "spacing": 8
   },
   "clock": {
     "format": "{:%I:%M %p}",
@@ -160,8 +163,8 @@
   "idle_inhibitor": {
     "format": "{icon}",
     "format-icons": {
-      "activated": "",
-      "deactivated": ""
+      "activated": "󰅶",
+      "deactivated": "󰾪"
     },
     "on-click": "bash -c '[ -f /tmp/waybar_inhibitor_active ] && rm /tmp/waybar_inhibitor_active || touch /tmp/waybar_inhibitor_active'",
     "tooltip": true,
@@ -169,22 +172,24 @@
     "tooltip-format-deactivated": "Inhibitor Inactive"
   },
   "pulseaudio": {
+    "scroll-step": 5,
     "format": "{volume}% {icon} {format_source}",
-    "format-bluetooth": "{volume}% {icon} {format_source}",
-    "format-bluetooth-muted": " {icon} {format_source}",
-    "format-muted": " {format_source}",
-    "format-source": "{volume}% ",
-    "format-source-muted": "",
+    "format-bluetooth": "{volume}% {icon} 󰂯 {format_source}",
+    "format-bluetooth-muted": "󰝟 {icon} 󰂯 {format_source}",
+    "format-muted": "󰝟 {format_source}",
+    "format-source": "{volume}% 󰍬",
+    "format-source-muted": "󰍭",
     "format-icons": {
-      "headphone": "",
-      "hands-free": "",
-      "headset": "",
-      "phone": "",
-      "portable": "",
-      "car": "",
-      "default": ["", "", ""]
+      "headphone": "󰋋",
+      "hands-free": "󰋎",
+      "headset": "󰋎",
+      "phone": "󰏲",
+      "portable": "󰏲",
+      "car": "󰄋",
+      "default": ["󰕿", "󰖀", "󰕾"]
     },
-    "on-click": "pavucontrol"
+    "on-click": "pavucontrol",
+    "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
   },
   "battery": {
     "interval": 10,
@@ -198,18 +203,20 @@
       "on-charging-100": "notify-send -u normal 'Battery Full!'"
     },
     "format": "{capacity}% {icon}",
-    "format-icons": ["", "", "", "", ""],
+    "format-charging": "{capacity}% 󰂄",
+    "format-plugged": "{capacity}% 󰚥",
+    "format-icons": ["󰁺", "󰁼", "󰁾", "󰂀", "󰁹"],
     "max-length": 25
   },
   "cpu": {
     "interval": 10,
-    "format": "{usage}% {icon}",
-    "format-icons": ["", "", "", ""], // A simple set of icons for consistent display
+    "format": "{usage}% 󰍛",
     "states": {
       "warning": 50,
       "critical": 80
     },
     "max-length": 25
   },
-  "output": ["eDP-2", "eDP-1"] 
+  "output": ["eDP-2", "eDP-1"]
 }
+

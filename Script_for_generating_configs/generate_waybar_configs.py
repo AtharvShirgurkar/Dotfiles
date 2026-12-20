@@ -36,7 +36,7 @@ CSS_TEMPLATE = """/* ===========================================================
  * =========================================================================== */
 
 * {{
-  font-family: "Noto Sans", "Font Awesome 7 Free", "Font Awesome 7 Brands", Roboto, Helvetica, Arial, sans-serif;
+  font-family: "Noto Sans", "FiraCode Nerd Font Propo", "Font Awesome 7 Free", "Font Awesome 7 Brands", sans-serif;
   font-size: 14px;
 }}
 
@@ -148,7 +148,8 @@ window#waybar {{
   border-radius: 6px;
 }}
 
-#battery.charging {{
+#battery.charging,
+#battery.plugged {{
   color: {green};
 }}
 
